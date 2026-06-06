@@ -1,0 +1,4 @@
+/* Cleared default styles to prevent conflicts with App.css */
+body {
+  margin: 0;
+}
